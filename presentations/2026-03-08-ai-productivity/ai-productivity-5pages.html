@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AI提高生产力（5页）</title>
+  <style>
+    :root{--bg:#0d1117;--fg:#e6edf3;--muted:#9fb0c3;--a:#58a6ff;--b:#3fb950;--panel:#161b22}
+    *{box-sizing:border-box} body{margin:0;background:radial-gradient(circle at 20% 10%,#1b2333,#0d1117 65%);color:var(--fg);font-family:Inter,"PingFang SC","Microsoft YaHei",sans-serif;overflow:hidden}
+    .deck{display:flex;height:100vh;transition:transform .45s ease}
+    .slide{min-width:100vw;padding:64px 72px;display:flex;flex-direction:column;justify-content:center;gap:18px}
+    h1{font-size:54px;margin:0} h2{font-size:40px;margin:0} p,li{font-size:24px;line-height:1.5;color:var(--muted)}
+    .tag{display:inline-block;font-size:14px;padding:6px 12px;border-radius:999px;border:1px solid #2b3a4f;background:#111827;color:#b8c6d9}
+    .grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+    .card{background:rgba(255,255,255,.03);border:1px solid #2c3b52;border-radius:14px;padding:16px}
+    .card h3{margin:0 0 8px;font-size:24px;color:var(--fg)}
+    .kpi{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+    .kpi .card strong{font-size:30px;color:var(--a)}
+    .footer{position:fixed;left:24px;right:24px;bottom:16px;display:flex;justify-content:space-between;font-size:14px;color:#8ca0ba}
+    .dots{position:fixed;right:20px;top:50%;transform:translateY(-50%);display:flex;flex-direction:column;gap:10px}
+    .dot{width:10px;height:10px;border-radius:50%;background:#3a4759}.dot.active{background:var(--a)}
+  </style>
+</head>
+<body>
+  <div class="deck" id="deck">
+    <section class="slide">
+      <span class="tag">Page 1 / 5</span>
+      <h1>AI提高生产力</h1>
+      <p>核心命题：把 AI 从“聊天工具”升级为“工作流引擎”。</p>
+      <p>目标不是替代人，而是让人把时间从<strong style="color:#fff">重复执行</strong>转向<strong style="color:#fff">高价值决策</strong>。</p>
+    </section>
+
+    <section class="slide">
+      <span class="tag">Page 2 / 5</span>
+      <h2>生产力提升的 3 条主路径</h2>
+      <div class="grid">
+        <div class="card"><h3>1) 提速</h3><p>文档总结、代码生成、数据初分析，从小时级压缩到分钟级。</p></div>
+        <div class="card"><h3>2) 提质</h3><p>通过标准提示词、校验模板与知识库，降低低级错误。</p></div>
+        <div class="card"><h3>3) 提效协同</h3><p>让 AI 接入项目工具链，形成“人机协同”的闭环流程。</p></div>
+        <div class="card"><h3>关键原则</h3><p>先流程后模型：先定义SOP，再决定 AI 放在哪一环。</p></div>
+      </div>
+    </section>
+
+    <section class="slide">
+      <span class="tag">Page 3 / 5</span>
+      <h2>可落地场景（团队维度）</h2>
+      <div class="grid">
+        <div class="card"><h3>研发</h3><p>需求转任务、样板代码、测试用例、PR 说明自动生成。</p></div>
+        <div class="card"><h3>运营</h3><p>内容草稿、标题 A/B、用户反馈聚类与周报生成。</p></div>
+        <div class="card"><h3>销售/客服</h3><p>话术推荐、工单摘要、知识库问答与质检抽检。</p></div>
+        <div class="card"><h3>管理</h3><p>会议纪要行动项提取、风险预警、经营看板解释。</p></div>
+      </div>
+      <p>建议：优先挑选<strong style="color:#fff">高频、规则清晰、可量化</strong>的任务先改造。</p>
+    </section>
+
+    <section class="slide">
+      <span class="tag">Page 4 / 5</span>
+      <h2>衡量 AI 生产力的 KPI</h2>
+      <div class="kpi">
+        <div class="card"><strong>TTR</strong><p>任务完成时间（Time to Result）</p></div>
+        <div class="card"><strong>FTR</strong><p>一次通过率（First-Time Right）</p></div>
+        <div class="card"><strong>Reuse</strong><p>模板/流程复用率</p></div>
+        <div class="card"><strong>ROI</strong><p>单位投入产出比</p></div>
+      </div>
+      <p>经验值：先做“辅助决策 + 自动执行”组合，通常比单纯聊天提效更明显。</p>
+    </section>
+
+    <section class="slide">
+      <span class="tag">Page 5 / 5</span>
+      <h2>90 天实施路线图</h2>
+      <div class="grid">
+        <div class="card"><h3>0-30 天：试点</h3><p>选 2~3 个场景，建立提示词库与审核机制。</p></div>
+        <div class="card"><h3>31-60 天：集成</h3><p>打通文档、IM、代码仓库、工单系统，实现流程编排。</p></div>
+        <div class="card"><h3>61-90 天：规模化</h3><p>沉淀标准作业模板，按部门复制，纳入绩效指标。</p></div>
+        <div class="card"><h3>成功关键</h3><p>组织机制 > 工具本身：明确 owner、规范、复盘节奏。</p></div>
+      </div>
+      <p>结论：AI 提高生产力的本质，是把“经验”转成“可执行系统”。</p>
+    </section>
+  </div>
+
+  <div class="dots" id="dots"></div>
+  <div class="footer"><span>←/→ 键翻页</span><span id="page">1 / 5</span></div>
+
+  <script>
+    const total=5, deck=document.getElementById('deck'), dots=document.getElementById('dots'), page=document.getElementById('page');
+    let i=0;
+    for(let k=0;k<total;k++){const d=document.createElement('div');d.className='dot'+(k===0?' active':'');d.onclick=()=>go(k);dots.appendChild(d)}
+    function go(n){i=Math.max(0,Math.min(total-1,n));deck.style.transform=`translateX(-${i*100}vw)`;[...dots.children].forEach((d,idx)=>d.classList.toggle('active',idx===i));page.textContent=`${i+1} / ${total}`}
+    addEventListener('keydown',e=>{if(e.key==='ArrowRight'||e.key===' ')go(i+1);if(e.key==='ArrowLeft')go(i-1)})
+  </script>
+</body>
+</html>
